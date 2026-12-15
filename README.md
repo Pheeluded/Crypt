@@ -21,6 +21,10 @@ STL-filer och printguider finns i [`print3d/`](print3d/).
 - Guide: [`print3d/PRINT_KOBRA_X.md`](print3d/PRINT_KOBRA_X.md)
 
 ### Dumpling Clicker (2 colors)
-- Look: [`print3d/images/dumpling-clicker-look.jpg`](print3d/images/dumpling-clicker-look.jpg)
+
+![Dumpling Clicker look](print3d/images/dumpling-clicker-look.jpg)
+
+![Model previews](print3d/images/dumpling_models_preview.png)
+
 - Plate: `print3d/stl/dumpling_plate_kobra_x.stl` (cream shell + lime core)
-- Guide / layout: [`print3d/PRINT_DUMPLING_KOBRA_X.md`](print3d/PRINT_DUMPLING_KOBRA_X.md), [`print3d/layout_dumpling_kobra_x.svg`](print3d/layout_dumpling_kobra_x.svg)
+- Guide: [`print3d/PRINT_DUMPLING_KOBRA_X.md`](print3d/PRINT_DUMPLING_KOBRA_X.md)

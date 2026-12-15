@@ -2,7 +2,19 @@
 
 Two-color dumpling fidget: cream **shell** + lime **core** (Clicker).
 
-![How it looks](images/dumpling-clicker-look.jpg)
+## How it looks
+
+![Assembled dumpling Clicker](images/dumpling-clicker-look.jpg)
+
+## 3D model previews
+
+![Shell, core, and plate previews](images/dumpling_models_preview.png)
+
+| Part | Preview |
+| --- | --- |
+| Shell (cream) | ![Shell](images/dumpling_shell_preview.png) |
+| Core / Clicker (lime) | ![Core](images/dumpling_core_preview.png) |
+| Kobra X plate | ![Plate](images/dumpling_plate_preview.png) |
 
 ## Files
 
@@ -10,10 +22,10 @@ Two-color dumpling fidget: cream **shell** + lime **core** (Clicker).
 | --- | --- | --- |
 | `stl/dumpling_shell.stl` | Cream / dough PLA | Outer dumpling wrapper |
 | `stl/dumpling_core.stl` | Lime / green PLA | Pressable filling / Clicker |
-| `stl/dumpling_plate_kobra_x.stl` | Both on one bed | Full plate layout (~92 × 44 mm) |
+| `stl/dumpling_plate_kobra_x.stl` | Both on one bed | Full plate layout (~95 × 48 mm) |
 | `layout_dumpling_kobra_x.svg` | — | Bed diagram for Kobra X |
 
-Regenerate:
+Regenerate STLs:
 
 ```bash
 pip install -r print3d/requirements.txt
@@ -22,15 +34,7 @@ python3 print3d/generate_dumpling.py
 
 ## Print layout (Kobra X 260 × 260 mm)
 
-```
-┌──────────────── Kobra X bed 260 × 260 ────────────────┐
-│                                                       │
-│          [ cream SHELL ]     [ lime CORE ]            │
-│             ~60×48 mm          ~24×20 mm              │
-│                                                       │
-│   File: dumpling_plate_kobra_x.stl  (centered OK)     │
-└───────────────────────────────────────────────────────┘
-```
+![Bed layout diagram](layout_dumpling_kobra_x.svg)
 
 Both parts sit flat on the bed, **no supports**, well inside the 260 mm square.
 
@@ -52,10 +56,8 @@ Both parts sit flat on the bed, **no supports**, well inside the 260 mm square.
 2. Swap filament to lime, print `dumpling_core.stl`.  
 3. Snap the core into the shell until the nubs click.
 
-**Option B — one plate + filament swap**  
-1. Load `dumpling_plate_kobra_x.stl`.  
-2. In the slicer, add a **pause** after the shell finishes its solid height (or print shell first by hiding the core object, then resume with the core).  
-3. Or paint/assign objects if you use a multi-color capable workflow.
+**Option B — one plate**  
+Load `dumpling_plate_kobra_x.stl`, print shell in cream and core in lime (separate runs or filament swap).
 
 ## Assembly
 

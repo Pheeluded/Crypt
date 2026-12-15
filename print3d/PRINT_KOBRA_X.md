@@ -2,6 +2,14 @@
 
 Byggvolym Kobra X: **260 × 260 × 260 mm**. Delarna är små och får plats med marginal.
 
+## Model previews
+
+![Housing](images/klick_housing_preview.png)
+
+![Clicker](images/klick_clicker_preview.png)
+
+![Plate](images/klick_plate_preview.png)
+
 ## Filer
 
 | Fil | Vad |
