@@ -1,2 +1,13 @@
-# Crypt
-Just here tp se what i can learn
+# Klick
+
+En fyrkantig klickleksak. Tryck in klicken i fyrkanten.
+
+## Kör lokalt
+
+Öppna `index.html` i webbläsaren, eller starta en enkel server:
+
+```bash
+python3 -m http.server 8000 --bind 127.0.0.1
+```
+
+Gå till `http://127.0.0.1:8000`.
