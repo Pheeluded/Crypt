@@ -1,7 +1,6 @@
 :root {
   --ink: #152417;
   --leaf: #1f3d2b;
-  --moss: #2f5a3d;
   --lime: #c6f27a;
   --butter: #f3e2a8;
   --clay: #d9844f;
@@ -9,6 +8,8 @@
   --shadow: rgba(21, 36, 23, 0.35);
   --ease-pop: cubic-bezier(0.2, 0.9, 0.25, 1.15);
   --ease-press: cubic-bezier(0.3, 0.7, 0.2, 1);
+  --toy-size: min(68vw, 300px);
+  --clicker-size: min(38vw, 148px);
 }
 
 *,
@@ -29,6 +30,8 @@ body {
   font-family: "DM Sans", sans-serif;
   background: var(--leaf);
   overflow: hidden;
+  user-select: none;
+  -webkit-user-select: none;
 }
 
 .atmosphere {
@@ -65,7 +68,7 @@ body {
   align-items: center;
   justify-items: center;
   padding: clamp(1.25rem, 4vw, 2.5rem);
-  gap: clamp(1rem, 3vh, 1.75rem);
+  gap: clamp(0.75rem, 2.5vh, 1.5rem);
 }
 
 .brand {
@@ -77,7 +80,7 @@ body {
   margin: 0;
   font-family: "Bricolage Grotesque", sans-serif;
   font-weight: 800;
-  font-size: clamp(3.4rem, 14vw, 6.5rem);
+  font-size: clamp(3.2rem, 13vw, 6rem);
   letter-spacing: -0.06em;
   line-height: 0.9;
   color: var(--lime);
@@ -89,90 +92,104 @@ body {
   font-size: clamp(1rem, 2.6vw, 1.2rem);
   color: var(--butter);
   opacity: 0.92;
+  max-width: 22rem;
 }
 
-.toy {
+.playfield {
   position: relative;
-  width: min(72vw, 320px);
-  aspect-ratio: 1;
-  border: 0;
-  padding: 0;
-  cursor: pointer;
-  background: transparent;
-  border-radius: 18%;
-  -webkit-tap-highlight-color: transparent;
-  touch-action: manipulation;
+  width: min(92vw, 420px);
+  height: calc(var(--toy-size) + var(--clicker-size) * 0.85);
+  display: grid;
+  place-items: start center;
+  padding-top: 0;
   animation: toy-in 900ms var(--ease-pop) 120ms both;
 }
 
-.toy:focus-visible {
+.socket {
+  position: relative;
+  width: var(--toy-size);
+  aspect-ratio: 1;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  border-radius: 18%;
+  cursor: default;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.socket:focus-visible {
   outline: 3px solid var(--lime);
   outline-offset: 10px;
 }
 
-.toy-face {
+.socket-face {
   position: absolute;
   inset: 0;
   border-radius: inherit;
-  background:
-    linear-gradient(145deg, #3f6b4d 0%, #2a4d36 48%, #1d3828 100%);
+  background: linear-gradient(145deg, #3f6b4d 0%, #2a4d36 48%, #1d3828 100%);
   box-shadow:
     0 18px 0 #122218,
     0 28px 40px var(--shadow),
     inset 0 2px 0 rgba(255, 255, 255, 0.18);
   transition:
-    transform 140ms var(--ease-press),
-    box-shadow 140ms var(--ease-press);
-  overflow: hidden;
+    transform 160ms var(--ease-press),
+    box-shadow 160ms var(--ease-press),
+    filter 160ms ease;
 }
 
-.toy-well {
+.socket-well {
   position: absolute;
   inset: 14%;
   border-radius: 22%;
   background:
-    radial-gradient(circle at 35% 28%, rgba(255, 255, 255, 0.12), transparent 40%),
+    radial-gradient(circle at 35% 28%, rgba(255, 255, 255, 0.1), transparent 40%),
     linear-gradient(160deg, #163024, #0f1d16);
   box-shadow:
     inset 0 10px 18px rgba(0, 0, 0, 0.45),
     inset 0 -4px 8px rgba(198, 242, 122, 0.08);
-}
-
-.toy-plunger {
-  position: absolute;
-  inset: 22%;
-  border-radius: 24%;
-  background:
-    linear-gradient(160deg, #e8f7b2 0%, var(--lime) 40%, #9ecf4a 100%);
-  box-shadow:
-    0 10px 0 #6f9a2e,
-    0 16px 22px rgba(0, 0, 0, 0.28),
-    inset 0 2px 0 rgba(255, 255, 255, 0.55);
   display: grid;
   place-items: center;
+  overflow: hidden;
+}
+
+.socket-empty-label {
+  margin: 0;
+  font-family: "Bricolage Grotesque", sans-serif;
+  font-weight: 800;
+  font-size: clamp(0.95rem, 3.4vw, 1.15rem);
+  letter-spacing: -0.02em;
+  color: rgba(243, 226, 168, 0.42);
+  text-align: center;
+  padding: 0 0.75rem;
+  transition: opacity 180ms ease;
+}
+
+.socket.is-ready .socket-empty-label,
+.socket.is-loaded .socket-empty-label {
+  opacity: 0;
+}
+
+.socket.is-ready .socket-face {
+  transform: translateY(-2px) scale(1.02);
+  filter: brightness(1.08);
+  box-shadow:
+    0 20px 0 #122218,
+    0 0 0 3px rgba(198, 242, 122, 0.55),
+    0 32px 44px var(--shadow),
+    inset 0 2px 0 rgba(255, 255, 255, 0.18);
+}
+
+.socket.is-loaded {
+  cursor: pointer;
+}
+
+.socket.is-loaded .socket-face {
   transition:
     transform 140ms var(--ease-press),
     box-shadow 140ms var(--ease-press);
 }
 
-.toy-dot {
-  width: 18%;
-  aspect-ratio: 1;
-  border-radius: 50%;
-  background: rgba(21, 36, 23, 0.22);
-  box-shadow: inset 0 2px 3px rgba(0, 0, 0, 0.25);
-}
-
-.toy:hover .toy-face {
-  transform: translateY(-2px);
-  box-shadow:
-    0 20px 0 #122218,
-    0 32px 44px var(--shadow),
-    inset 0 2px 0 rgba(255, 255, 255, 0.18);
-}
-
-.toy.is-pressed .toy-face,
-.toy:active .toy-face {
+.socket.is-pressed .socket-face {
   transform: translateY(10px);
   box-shadow:
     0 8px 0 #122218,
@@ -180,8 +197,95 @@ body {
     inset 0 2px 0 rgba(255, 255, 255, 0.18);
 }
 
-.toy.is-pressed .toy-plunger,
-.toy:active .toy-plunger {
+.clicker {
+  position: absolute;
+  left: 50%;
+  top: calc(var(--toy-size) + var(--clicker-size) * 0.58);
+  width: var(--clicker-size);
+  aspect-ratio: 1;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  border-radius: 24%;
+  cursor: grab;
+  touch-action: none;
+  -webkit-tap-highlight-color: transparent;
+  transform: translate(-50%, -50%);
+  z-index: 5;
+  transition: filter 160ms ease;
+}
+
+.clicker:focus-visible {
+  outline: 3px solid var(--butter);
+  outline-offset: 8px;
+}
+
+.clicker.is-dragging {
+  cursor: grabbing;
+  z-index: 20;
+  transition: none;
+}
+
+.clicker.is-dragging .clicker-body {
+  transform: scale(1.06) rotate(-4deg);
+  box-shadow:
+    0 18px 0 #6f9a2e,
+    0 28px 36px rgba(0, 0, 0, 0.35),
+    inset 0 2px 0 rgba(255, 255, 255, 0.55);
+}
+
+.clicker.is-seated {
+  left: 50%;
+  top: calc(var(--toy-size) / 2);
+  width: calc(var(--toy-size) * 0.56);
+  cursor: pointer;
+  animation: seat-in 380ms var(--ease-pop);
+}
+
+.clicker.is-seated .clicker-body {
+  box-shadow:
+    0 10px 0 #6f9a2e,
+    0 16px 22px rgba(0, 0, 0, 0.28),
+    inset 0 2px 0 rgba(255, 255, 255, 0.55);
+}
+
+.clicker-body {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: linear-gradient(160deg, #e8f7b2 0%, var(--lime) 40%, #9ecf4a 100%);
+  box-shadow:
+    0 12px 0 #6f9a2e,
+    0 18px 26px rgba(0, 0, 0, 0.28),
+    inset 0 2px 0 rgba(255, 255, 255, 0.55);
+  display: grid;
+  place-items: center;
+  gap: 0.35rem;
+  transition:
+    transform 140ms var(--ease-press),
+    box-shadow 140ms var(--ease-press);
+}
+
+.clicker-label {
+  font-family: "Bricolage Grotesque", sans-serif;
+  font-weight: 800;
+  font-size: clamp(0.85rem, 3.2vw, 1.05rem);
+  letter-spacing: -0.03em;
+  color: var(--ink);
+  line-height: 1;
+}
+
+.clicker-dot {
+  width: 16%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: rgba(21, 36, 23, 0.22);
+  box-shadow: inset 0 2px 3px rgba(0, 0, 0, 0.25);
+}
+
+.socket.is-pressed .clicker.is-seated .clicker-body,
+.clicker.is-seated.is-pressed .clicker-body {
   transform: translateY(8px) scale(0.96);
   box-shadow:
     0 3px 0 #6f9a2e,
@@ -189,7 +293,7 @@ body {
     inset 0 2px 0 rgba(255, 255, 255, 0.45);
 }
 
-.toy.is-pop .toy-plunger {
+.clicker.is-seated.is-pop .clicker-body {
   animation: plunger-bounce 420ms var(--ease-pop);
 }
 
@@ -197,7 +301,7 @@ body {
   position: absolute;
   left: 50%;
   top: 50%;
-  width: 18%;
+  width: 22%;
   aspect-ratio: 1;
   border-radius: 50%;
   border: 2px solid rgba(198, 242, 122, 0.7);
@@ -205,6 +309,7 @@ body {
   opacity: 0.9;
   pointer-events: none;
   animation: ripple-out 520ms ease-out forwards;
+  z-index: 6;
 }
 
 .count {
@@ -218,6 +323,12 @@ body {
   letter-spacing: -0.03em;
   color: var(--butter);
   animation: rise-in 700ms var(--ease-pop) 220ms both;
+  min-height: 1.2em;
+}
+
+.count.is-waiting {
+  opacity: 0.35;
+  filter: grayscale(0.35);
 }
 
 .count-label {
@@ -268,6 +379,18 @@ body {
   }
 }
 
+@keyframes seat-in {
+  0% {
+    transform: translate(-50%, -50%) scale(1.12);
+  }
+  70% {
+    transform: translate(-50%, -50%) scale(0.96);
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(1);
+  }
+}
+
 @keyframes plunger-bounce {
   0% {
     transform: translateY(8px) scale(0.96);
@@ -301,16 +424,17 @@ body {
 
 @media (prefers-reduced-motion: reduce) {
   .brand,
-  .toy,
+  .playfield,
   .count,
-  .toy.is-pop .toy-plunger,
+  .clicker.is-seated,
+  .clicker.is-seated.is-pop .clicker-body,
   .count.is-bump #count,
   .ripple {
     animation: none !important;
   }
 
-  .toy-face,
-  .toy-plunger {
+  .socket-face,
+  .clicker-body {
     transition: none;
   }
 }

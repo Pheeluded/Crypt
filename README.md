@@ -1,6 +1,6 @@
 # Klick
 
-En fyrkantig klickleksak. Tryck in klicken i fyrkanten.
+En fyrkantig klickleksak. Dra in den lilla **Clickern** i fyrkanten, tryck för att klicka, dubbelklicka för att ta ut den.
 
 ## Kör lokalt
 
