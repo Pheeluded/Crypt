@@ -20,11 +20,11 @@ STL-filer och printguider finns i [`print3d/`](print3d/).
 - `print3d/stl/klick_plate_kobra_x.stl`
 - Guide: [`print3d/PRINT_KOBRA_X.md`](print3d/PRINT_KOBRA_X.md)
 
-### Dumpling Clicker (2 colors)
+### Dumpling Clicker (2 colors + insertable mechanism)
 
-![Dumpling Clicker look](print3d/images/dumpling-clicker-look.jpg)
+![Insert Clicker mechanism into dumpling](print3d/images/dumpling_insert_preview.png)
 
-![Model previews](print3d/images/dumpling_models_preview.png)
-
-- Plate: `print3d/stl/dumpling_plate_kobra_x.stl` (cream shell + lime core)
+- Cream shell with a pocket + lime **Clicker mechanism** you push in
+- Plate: `print3d/stl/dumpling_plate_kobra_x.stl`
+- Mechanism: `print3d/stl/clicker_mechanism.stl`
 - Guide: [`print3d/PRINT_DUMPLING_KOBRA_X.md`](print3d/PRINT_DUMPLING_KOBRA_X.md)

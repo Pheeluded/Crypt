@@ -1,44 +1,51 @@
 # Dumpling Clicker — Anycubic Kobra X
 
-Two-color dumpling fidget: cream **shell** + lime **core** (Clicker).
+Cream **dumpling shell** with a pocket where you **insert the lime Clicker mechanism**.
 
-## How it looks
+## How it works
 
-![Assembled dumpling Clicker](images/dumpling-clicker-look.jpg)
+1. Print the cream shell and the lime Clicker mechanism (separate colors).
+2. Push the mechanism into the top hole until it snaps under the retention nubs.
+3. Press the button on the mechanism to click.
+4. Pull straight up to take the mechanism out again.
 
-## 3D model previews
+![Insert mechanism into dumpling](images/dumpling_insert_preview.png)
 
-![Shell, core, and plate previews](images/dumpling_models_preview.png)
+![Assembled look](images/dumpling-clicker-look.jpg)
+
+## Model previews
 
 | Part | Preview |
 | --- | --- |
-| Shell (cream) | ![Shell](images/dumpling_shell_preview.png) |
-| Core / Clicker (lime) | ![Core](images/dumpling_core_preview.png) |
+| Shell (cream) — pocket for mechanism | ![Shell](images/dumpling_shell_preview.png) |
+| Clicker mechanism (lime) — insertable | ![Mechanism](images/clicker_mechanism_preview.png) |
 | Kobra X plate | ![Plate](images/dumpling_plate_preview.png) |
 
 ## Files
 
 | File | Color | Role |
 | --- | --- | --- |
-| `stl/dumpling_shell.stl` | Cream / dough PLA | Outer dumpling wrapper |
-| `stl/dumpling_core.stl` | Lime / green PLA | Pressable filling / Clicker |
-| `stl/dumpling_plate_kobra_x.stl` | Both on one bed | Full plate layout (~95 × 48 mm) |
-| `layout_dumpling_kobra_x.svg` | — | Bed diagram for Kobra X |
-
-Regenerate STLs:
+| `stl/dumpling_shell.stl` | Cream PLA | Dumpling body with ~20.7 mm pocket |
+| `stl/clicker_mechanism.stl` | Lime PLA | Print-in-place Clicker you set into the shell |
+| `stl/dumpling_core.stl` | Lime PLA | Same as `clicker_mechanism.stl` (alias) |
+| `stl/dumpling_plate_kobra_x.stl` | Both | Bed layout (~96 × 48 mm) |
 
 ```bash
 pip install -r print3d/requirements.txt
 python3 print3d/generate_dumpling.py
 ```
 
-## Print layout (Kobra X 260 × 260 mm)
+## Pocket / mechanism size
 
-![Bed layout diagram](layout_dumpling_kobra_x.svg)
+| | mm |
+| --- | --- |
+| Mechanism outer diameter | 20.0 |
+| Shell pocket diameter | ≈ 20.7 |
+| Mechanism height | ≈ 18 |
 
-Both parts sit flat on the bed, **no supports**, well inside the 260 mm square.
+This is the insertable **Clicker-mekanism** for the dumpling — not glued in.
 
-## Recommended settings
+## Print settings (Kobra X 260³)
 
 | Setting | Value |
 | --- | --- |
@@ -47,25 +54,11 @@ Both parts sit flat on the bed, **no supports**, well inside the 260 mm square.
 | Infill | 15–25 % |
 | Supports | None |
 | Bed / nozzle (PLA) | 60 °C / 200–210 °C |
-| Speed | 150–300 mm/s (Kobra X) |
+| Glue on bed | Recommended for the small mechanism |
 
-### Two colors on a single-extruder Kobra X
-
-**Option A — separate prints (easiest)**  
-1. Print `dumpling_shell.stl` in cream.  
-2. Swap filament to lime, print `dumpling_core.stl`.  
-3. Snap the core into the shell until the nubs click.
-
-**Option B — one plate**  
-Load `dumpling_plate_kobra_x.stl`, print shell in cream and core in lime (separate runs or filament swap).
-
-## Assembly
-
-1. Push the lime core into the top opening of the cream shell.  
-2. Press the core — it is the Clicker.  
-3. Pull straight up to remove if you want to swap colors later.
+Print shell in cream, mechanism in lime (two runs, or one plate + filament swap).
 
 ## Fit tips
 
-- Core too tight: scale core to **99 %** or sand the equator lightly.  
-- Core too loose: scale core to **100.5–101 %**.  
+- Mechanism too tight in shell: sand the outer wall lightly, or scale mechanism to **99 %**.
+- Weak click: try 0.16 mm layers; let the part cool fully before first clicks.

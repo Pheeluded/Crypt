@@ -1,8 +1,11 @@
-Dumpling Clicker — 2-color assignment
-=====================================
-dumpling_shell.stl  ->  Cream / dough (PLA)
-dumpling_core.stl   ->  Lime / filling (PLA)
+Dumpling Clicker — insertable mechanism
+======================================
+dumpling_shell.stl       ->  Cream / dough (PLA)
+clicker_mechanism.stl    ->  Lime / Clicker mechanism (PLA)
 
-Print both on one plate: dumpling_plate_kobra_x.stl
-Then pause mid-print to swap filament, OR print separately
-and snap the lime core into the cream shell.
+Assembly: push the lime Clicker mechanism into the top hole
+of the cream dumpling until the flange snaps under the nubs.
+Press the button on the mechanism to click.
+
+Pocket ID ≈ 20.7 mm  |  Mechanism OD = 20.0 mm
+Plate: dumpling_plate_kobra_x.stl
