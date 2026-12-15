@@ -2,7 +2,16 @@
 
 Handhållen fidget-klicker med taktil “klick”-känsla via flexure-armar (inga metallfjädrar).
 
-![Ihopmonterad förhandsvisning](preview/assembly.png)
+## Interaktiv förhandsvisning
+
+Öppna `preview-app/` i en webbläsare (eller den publicerade appen) för att rotera modellen som färdig PLA/PETG-plast:
+
+```bash
+cd click-toy/preview-app && python3 -m http.server 8765
+# öppna http://127.0.0.1:8765
+```
+
+![Färdig one-piece](preview/klick_finished_onepiece.png)
 
 ## Varianter
 
