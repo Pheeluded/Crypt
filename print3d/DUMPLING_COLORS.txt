@@ -1,0 +1,11 @@
+Dumpling Clicker — insertable mechanism
+======================================
+dumpling_shell.stl       ->  Cream / dough (PLA)
+clicker_mechanism.stl    ->  Lime / Clicker mechanism (PLA)
+
+Assembly: push the lime Clicker mechanism into the top hole
+of the cream dumpling until the flange snaps under the nubs.
+Press the button on the mechanism to click.
+
+Pocket ID ≈ 20.7 mm  |  Mechanism OD = 20.0 mm
+Plate: dumpling_plate_kobra_x.stl

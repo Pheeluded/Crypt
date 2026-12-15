@@ -14,7 +14,17 @@ Gå till `http://127.0.0.1:8000`.
 
 ## 3D-print (Anycubic Kobra X)
 
-STL-filer och printguide finns i [`print3d/`](print3d/).
+STL-filer och printguider finns i [`print3d/`](print3d/).
 
-- Importera `print3d/stl/klick_plate_kobra_x.stl` i Anycubic Slicer
-- PLA, 0,2 mm lager, **utan support** — se [`print3d/PRINT_KOBRA_X.md`](print3d/PRINT_KOBRA_X.md)
+### Square Klick
+- `print3d/stl/klick_plate_kobra_x.stl`
+- Guide: [`print3d/PRINT_KOBRA_X.md`](print3d/PRINT_KOBRA_X.md)
+
+### Dumpling Clicker (2 colors + insertable mechanism)
+
+![Insert Clicker mechanism into dumpling](print3d/images/dumpling_insert_preview.png)
+
+- Cream shell with a pocket + lime **Clicker mechanism** you push in
+- Plate: `print3d/stl/dumpling_plate_kobra_x.stl`
+- Mechanism: `print3d/stl/clicker_mechanism.stl`
+- Guide: [`print3d/PRINT_DUMPLING_KOBRA_X.md`](print3d/PRINT_DUMPLING_KOBRA_X.md)
