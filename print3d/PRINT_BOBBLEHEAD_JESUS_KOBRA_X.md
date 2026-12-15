@@ -4,6 +4,8 @@ Three-part bobblehead: **body**, **head**, **spring**. Designed for the Kobra X 
 
 ![Look](images/bobblehead-jesus-look.jpg)
 
+Head motion demo: [`bobblehead_jesus_head_motion.mp4`](images/bobblehead_jesus_head_motion.mp4)
+
 ![Model previews](images/jesus_models_preview.png)
 
 ## Files
