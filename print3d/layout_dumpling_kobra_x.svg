@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" role="img" aria-label="Dumpling Clicker print layout for Anycubic Kobra X">
+  <rect width="720" height="520" fill="#1a2e22"/>
+  <text x="36" y="42" fill="#c6f27a" font-family="Arial,sans-serif" font-size="26" font-weight="700">Dumpling Clicker — Kobra X layout</text>
+  <text x="36" y="68" fill="#f3e2a8" font-family="Arial,sans-serif" font-size="14">Build volume 260 × 260 mm · 2 colors · no supports</text>
+
+  <!-- bed -->
+  <g transform="translate(80,100)">
+    <rect x="0" y="0" width="400" height="400" rx="8" fill="#243d2e" stroke="#c6f27a" stroke-width="2" stroke-dasharray="6 4"/>
+    <text x="200" y="28" text-anchor="middle" fill="#9ecf4a" font-family="Arial,sans-serif" font-size="13">Kobra X bed 260×260</text>
+
+    <!-- shell footprint -->
+    <ellipse cx="140" cy="210" rx="78" ry="58" fill="#f3e2a8" stroke="#d4c48a" stroke-width="2"/>
+    <path d="M70 190 Q140 150 210 190" fill="none" stroke="#c4b07a" stroke-width="3"/>
+    <path d="M80 185 Q110 165 140 180 Q170 165 200 185" fill="none" stroke="#b8a46e" stroke-width="2"/>
+    <text x="140" y="218" text-anchor="middle" fill="#5a4a28" font-family="Arial,sans-serif" font-size="13" font-weight="700">SHELL</text>
+    <text x="140" y="236" text-anchor="middle" fill="#5a4a28" font-family="Arial,sans-serif" font-size="11">cream / dough</text>
+
+    <!-- core footprint -->
+    <ellipse cx="300" cy="210" rx="36" ry="30" fill="#c6f27a" stroke="#8fbf3a" stroke-width="2"/>
+    <circle cx="300" cy="205" r="8" fill="#2a4d36" opacity="0.35"/>
+    <text x="300" y="248" text-anchor="middle" fill="#e8f0e2" font-family="Arial,sans-serif" font-size="13" font-weight="700">CORE</text>
+    <text x="300" y="266" text-anchor="middle" fill="#e8f0e2" font-family="Arial,sans-serif" font-size="11">lime / filling</text>
+
+    <text x="200" y="380" text-anchor="middle" fill="#e8f0e2" font-family="Arial,sans-serif" font-size="12">dumpling_plate_kobra_x.stl</text>
+  </g>
+
+  <!-- legend -->
+  <g transform="translate(520,140)">
+    <text x="0" y="0" fill="#e8f0e2" font-family="Arial,sans-serif" font-size="16" font-weight="700">Colors</text>
+    <rect x="0" y="20" width="28" height="28" rx="4" fill="#f3e2a8"/>
+    <text x="40" y="40" fill="#e8f0e2" font-family="Arial,sans-serif" font-size="13">dumpling_shell.stl</text>
+    <rect x="0" y="64" width="28" height="28" rx="4" fill="#c6f27a"/>
+    <text x="40" y="84" fill="#e8f0e2" font-family="Arial,sans-serif" font-size="13">dumpling_core.stl</text>
+    <text x="0" y="130" fill="#f3e2a8" font-family="Arial,sans-serif" font-size="13">1. Print shell cream</text>
+    <text x="0" y="152" fill="#f3e2a8" font-family="Arial,sans-serif" font-size="13">2. Print core lime</text>
+    <text x="0" y="174" fill="#f3e2a8" font-family="Arial,sans-serif" font-size="13">3. Snap core into shell</text>
+  </g>
+</svg>

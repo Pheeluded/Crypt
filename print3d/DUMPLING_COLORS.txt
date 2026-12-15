@@ -1,0 +1,8 @@
+Dumpling Clicker — 2-color assignment
+=====================================
+dumpling_shell.stl  ->  Cream / dough (PLA)
+dumpling_core.stl   ->  Lime / filling (PLA)
+
+Print both on one plate: dumpling_plate_kobra_x.stl
+Then pause mid-print to swap filament, OR print separately
+and snap the lime core into the cream shell.
