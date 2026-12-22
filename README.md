@@ -18,3 +18,7 @@ STL-filer och printguide finns i [`print3d/`](print3d/).
 
 - Importera `print3d/stl/klick_plate_kobra_x.stl` i Anycubic Slicer
 - PLA, 0,2 mm lager, **utan support** — se [`print3d/PRINT_KOBRA_X.md`](print3d/PRINT_KOBRA_X.md)
+
+## Övriga projekt
+
+- **[click-toy](click-toy/)** — 3D-utskrivbar fidget-klickleksak med STL, OpenSCAD och interaktiv förhandsvisning
