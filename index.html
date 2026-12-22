@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#1f3d2b" />
+    <title>Klick — sätt i Clickern</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=DM+Sans:ital,wght@0,400;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="atmosphere" aria-hidden="true"></div>
+    <main class="stage">
+      <header class="brand">
+        <p class="brand-name">Klick</p>
+        <p id="hint" class="brand-line">Dra in den lilla Clickern i fyrkanten.</p>
+      </header>
+
+      <div class="playfield">
+        <div
+          id="socket"
+          class="socket"
+          role="button"
+          tabindex="0"
+          aria-label="Fyrkantens hål. Droppa Clickern här."
+          aria-dropeffect="move"
+        >
+          <div class="socket-face">
+            <div class="socket-well">
+              <p class="socket-empty-label">Sätt i Clicker</p>
+            </div>
+          </div>
+        </div>
+
+        <button
+          id="clicker"
+          class="clicker"
+          type="button"
+          aria-grabbed="false"
+          aria-label="Liten Clicker. Dra den till fyrkanten för att sätta i."
+        >
+          <span class="clicker-body">
+            <span class="clicker-label">Clicker</span>
+            <span class="clicker-dot" aria-hidden="true"></span>
+          </span>
+        </button>
+      </div>
+
+      <p class="count" aria-live="polite">
+        <span id="count">0</span>
+        <span class="count-label">klick</span>
+      </p>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
